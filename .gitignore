@@ -1,0 +1,12 @@
+# Datasets, weights, local configuration, dependency checkouts and run artifacts stay private.
+*
+!/.gitignore
+!/README.md
+!/README.zh-CN.md
+!/requirements.txt
+!/lrr/
+!/lrr/*.py
+!/lrr/baselines/
+!/lrr/baselines/*.py
+!/docs/
+!/docs/experiments.md
