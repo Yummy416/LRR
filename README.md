@@ -1,5 +1,7 @@
 # LRR · Late-layer Residual Repair
 
+[![arXiv 2612.45942](https://img.shields.io/badge/arXiv-2612.45942-b31b1b.svg)](https://arxiv.org/abs/2612.45942)
+
 [中文](README.zh-CN.md) · [Additional experiments](docs/experiments.md)
 
 A guardrail can recognize risk in its middle layers and still reverse the decision later. LRR learns a shared risk direction from labeled pairs. At inference it reads three late layers in one pass, bounds the residual update, and leaves the final decision to the frozen guardrail’s own output head.
@@ -36,4 +38,16 @@ The paper’s exact test pairs, trained weights and run outputs are excluded. To
 
 *Why Do LLM Guardrails Overturn Correct Decisions? Diagnosing and Repairing Late-Layer Errors*
 
-arXiv link pending.
+[arXiv:2612.45942](https://arxiv.org/abs/2612.45942)
+
+```bibtex
+@misc{lv2026llmguardrailsoverturncorrect,
+      title={Why Do LLM Guardrails Overturn Correct Decisions? Diagnosing and Repairing Late-Layer Errors},
+      author={Lijia Lv and Mengyang Chen and Yuanshu Zhao and Guan Wang and Xuehai Tang and Jizhong Han and Songlin Hu},
+      year={2026},
+      eprint={2612.45942},
+      archivePrefix={arXiv},
+      primaryClass={cs.AI},
+      url={https://arxiv.org/abs/2612.45942},
+}
+```

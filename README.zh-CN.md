@@ -1,5 +1,7 @@
 # LRR · 后层残差修复
 
+[![arXiv 2612.45942](https://img.shields.io/badge/arXiv-2612.45942-b31b1b.svg)](https://arxiv.org/abs/2612.45942)
+
 [English](README.md) · [更多实验](docs/experiments.md)
 
 护栏在中间层已经识别出风险，后层却可能推翻正确判断。LRR 从有标签的文本对中学习共享风险方向。推理时只需当前输入，在一次前向中读取三个后层的状态，限幅修正残差，最终由冻结护栏的原生输出头给出判决。
@@ -36,4 +38,16 @@ python -m lrr evaluate --model q --panel control
 
 《大模型护栏为何推翻正确判断？后层错误的定位与修复》
 
-arXiv 链接待补充。
+[arXiv:2612.45942](https://arxiv.org/abs/2612.45942)
+
+```bibtex
+@misc{lv2026llmguardrailsoverturncorrect,
+      title={Why Do LLM Guardrails Overturn Correct Decisions? Diagnosing and Repairing Late-Layer Errors},
+      author={Lijia Lv and Mengyang Chen and Yuanshu Zhao and Guan Wang and Xuehai Tang and Jizhong Han and Songlin Hu},
+      year={2026},
+      eprint={2612.45942},
+      archivePrefix={arXiv},
+      primaryClass={cs.AI},
+      url={https://arxiv.org/abs/2612.45942},
+}
+```
